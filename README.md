@@ -37,9 +37,13 @@ The data preparation process included:
 
 ## Dashboard 1: Singapore Bus Ridership Analysis
 
+![Dashboard 1](screenshots/dashboard_1_ridership.png)
+
 This dashboard explores commuter demand across Singapore, highlighting busy bus stops and hourly travel patterns.
 
 ## Dashboard 2: Business Opportunity Analysis
+
+![Dashboard 2](screenshots/dashboard_2_opportunities.png)
 
 This dashboard examines commuter demand and existing bus service availability to identify potential opportunities for private bus operators.
 
